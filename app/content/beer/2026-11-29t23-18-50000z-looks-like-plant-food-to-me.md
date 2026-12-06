@@ -16,7 +16,8 @@
     "untappd": "https://untappd.com/b/looks-like-plant-food-to-me-sureshot-brewing/7021094"
   },
   "links": {
-    "untappd": "https://untappd.com/user/mikestreety/checkin/1618701402"
+    "untappd": "https://untappd.com/user/mikestreety/checkin/1618701402",
+    "instagram": "https://www.instagram.com/p/DgdRUynGiAw/"
   }
 }
 ---
