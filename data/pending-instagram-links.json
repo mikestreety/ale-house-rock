@@ -1,53 +1,5 @@
 [
 	{
-		"permalink": "beer/storm-pig-beer/",
-		"filePath": "app/content/beer/2026-11-21t18-14-20000z-storm.md",
-		"buffer_post_ids": [
-			"6b0cb4ee29c771e720e90a72"
-		],
-		"addedAt": "2026-11-29T23:27:43.050Z"
-	},
-	{
-		"permalink": "beer/offa-land-beer-the-three-legs-brewing-co/",
-		"filePath": "app/content/beer/2026-11-21t18-18-48000z-offa-land-beer.md",
-		"buffer_post_ids": [
-			"6b0cb50fccd88670283d4624"
-		],
-		"addedAt": "2026-11-29T23:28:15.941Z"
-	},
-	{
-		"permalink": "beer/looks-like-plant-food-to-me-sureshot-brewing-glasshouse-beer-co/",
-		"filePath": "app/content/beer/2026-11-29t23-18-50000z-looks-like-plant-food-to-me.md",
-		"buffer_post_ids": [
-			"6b0cb5273e3c740122f780c6"
-		],
-		"addedAt": "2026-11-29T23:28:39.305Z"
-	},
-	{
-		"permalink": "beer/iron-hart-pale-ale-badger-and-outland-beers-hall-woodhouse/",
-		"filePath": "app/content/beer/2026-11-29t23-22-38000z-iron-hart-pale-ale.md",
-		"buffer_post_ids": [
-			"6b0d6592d9d4d73db2ddc3eb"
-		],
-		"addedAt": "2026-11-30T12:01:22.433Z"
-	},
-	{
-		"permalink": "beer/my-old-friend-beer-hut-brewing-co/",
-		"filePath": "app/content/beer/2026-11-29t23-31-55000z-my-old-friend.md",
-		"buffer_post_ids": [
-			"6b0d659f983faafe6db82a9e"
-		],
-		"addedAt": "2026-11-30T12:01:35.760Z"
-	},
-	{
-		"permalink": "beer/dorset-crumple-ipa-piddle-brewery/",
-		"filePath": "app/content/beer/2026-11-14t17-36-53000z-dorset-crumple-ipa.md",
-		"buffer_post_ids": [
-			"6b0d9de33197e736ca8ce828"
-		],
-		"addedAt": "2026-11-30T16:01:40.171Z"
-	},
-	{
 		"permalink": "beer/hey-moon-abyss-brewing/",
 		"filePath": "app/content/beer/2026-12-05t16-00-23000z-hey-moon.md",
 		"buffer_post_ids": [
